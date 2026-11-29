@@ -5,8 +5,8 @@
     <name>MainWindow</name>
     <message>
         <location filename="../mainwindow.ui" line="35"/>
-        <location filename="../mainwindow.ui" line="7943"/>
-        <location filename="../mainwindow.ui" line="8298"/>
+        <location filename="../mainwindow.ui" line="7949"/>
+        <location filename="../mainwindow.ui" line="8304"/>
         <source>MPV-EASY设置</source>
         <translation>MPV-EASY Settings</translation>
     </message>
@@ -28,7 +28,7 @@
     <message>
         <location filename="../mainwindow.ui" line="267"/>
         <location filename="../mainwindow.ui" line="5756"/>
-        <location filename="../mainwindow.ui" line="6736"/>
+        <location filename="../mainwindow.ui" line="6747"/>
         <source>快捷键</source>
         <translation>Shortcut</translation>
     </message>
@@ -39,14 +39,14 @@
     </message>
     <message>
         <location filename="../mainwindow.ui" line="294"/>
-        <location filename="../mainwindow.ui" line="7001"/>
+        <location filename="../mainwindow.ui" line="7012"/>
         <source>文件关联</source>
         <translation>File Association</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="303"/>
-        <location filename="../mainwindow.ui" line="7201"/>
-        <location filename="../mainwindow.ui" line="7362"/>
+        <location filename="../mainwindow.ui" line="7212"/>
+        <location filename="../mainwindow.ui" line="7373"/>
         <source>关闭UAC</source>
         <translation>Disable UAC</translation>
     </message>
@@ -429,12 +429,12 @@ support non-english path, because Windows is very scripting unfriendly, if the s
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;adjustment range: 0 to 255 (0: opaque, 255: transparent)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7587"/>
+        <location filename="../mainwindow.ui" line="7598"/>
         <source>资源</source>
         <translation>Resources</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7655"/>
+        <location filename="../mainwindow.ui" line="7666"/>
         <source>MPV-EASY Player使用以下技术构建</source>
         <translation>MPV-EASY Player is built using the following technologies</translation>
     </message>
@@ -549,7 +549,7 @@ minimum width: 640px.</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4933"/>
-        <location filename="../mainwindow.ui" line="6014"/>
+        <location filename="../mainwindow.ui" line="6015"/>
         <source>音轨</source>
         <translation>audio tracks</translation>
     </message>
@@ -566,7 +566,7 @@ minimum width: 640px.</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4975"/>
-        <location filename="../mainwindow.ui" line="6004"/>
+        <location filename="../mainwindow.ui" line="6005"/>
         <source>字幕</source>
         <translation>subtitle tracks</translation>
     </message>
@@ -644,290 +644,280 @@ minimum width: 640px.</translation>
         <translation>disable close app function of click mouse wheel*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5889"/>
-        <location filename="../mainwindow.ui" line="6134"/>
-        <location filename="../mainwindow.ui" line="6266"/>
+        <location filename="../mainwindow.ui" line="5890"/>
+        <location filename="../mainwindow.ui" line="6145"/>
+        <location filename="../mainwindow.ui" line="6277"/>
         <source>行为</source>
         <translation>action</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5894"/>
-        <location filename="../mainwindow.ui" line="6271"/>
+        <location filename="../mainwindow.ui" line="5895"/>
+        <location filename="../mainwindow.ui" line="6282"/>
         <source>鼠标</source>
         <translation>mouse</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5899"/>
+        <location filename="../mainwindow.ui" line="5900"/>
         <source>键盘</source>
         <translation>keyboard</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5904"/>
-        <location filename="../mainwindow.ui" line="6139"/>
-        <location filename="../mainwindow.ui" line="6276"/>
+        <location filename="../mainwindow.ui" line="5905"/>
+        <location filename="../mainwindow.ui" line="6150"/>
+        <location filename="../mainwindow.ui" line="6287"/>
         <source>提示</source>
         <translation>tips</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5909"/>
+        <location filename="../mainwindow.ui" line="5910"/>
         <source>播放暂停</source>
         <translation>play / pause</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5914"/>
-        <source>左键/右键单击</source>
-        <translation>left or right mouse button: click</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.ui" line="5919"/>
+        <location filename="../mainwindow.ui" line="5920"/>
         <source>空格</source>
         <translation>space</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5924"/>
-        <source>右键行为仅【MPV原生GUI】模式下有效</source>
-        <translation>right-click behavior is valid only in [MPV Native GUI] mode</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.ui" line="5929"/>
+        <location filename="../mainwindow.ui" line="5930"/>
         <source>快进后退</source>
         <translation>seek</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5934"/>
+        <location filename="../mainwindow.ui" line="5935"/>
         <source>上</source>
         <translation>up</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5939"/>
+        <location filename="../mainwindow.ui" line="5940"/>
         <source>快进60秒</source>
         <translation>+ 1 minute(s)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5944"/>
+        <location filename="../mainwindow.ui" line="5945"/>
         <source>下</source>
         <translation>down</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5949"/>
+        <location filename="../mainwindow.ui" line="5950"/>
         <source>后退60秒</source>
         <translation>- 1 minute(s)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5954"/>
+        <location filename="../mainwindow.ui" line="5955"/>
         <source>右</source>
         <translation>right</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5959"/>
+        <location filename="../mainwindow.ui" line="5960"/>
         <source>快进10秒</source>
         <translation>+ 10 second(s)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5964"/>
+        <location filename="../mainwindow.ui" line="5965"/>
         <source>左</source>
         <translation>left</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5969"/>
+        <location filename="../mainwindow.ui" line="5970"/>
         <source>后退10秒</source>
         <translation>- 10 second(s)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5974"/>
+        <location filename="../mainwindow.ui" line="5975"/>
         <source>全屏播放</source>
         <translation>fullscreen playback</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5979"/>
+        <location filename="../mainwindow.ui" line="5980"/>
         <source>左键双击</source>
         <translation>left mouse button:double click</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5984"/>
+        <location filename="../mainwindow.ui" line="5985"/>
         <source>回车</source>
         <translation>enter</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5989"/>
+        <location filename="../mainwindow.ui" line="5990"/>
         <source>全屏/退出全屏</source>
         <translation>full screen and exit full screen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5994"/>
+        <location filename="../mainwindow.ui" line="5995"/>
         <source>ESC</source>
         <translation>ESC</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6216"/>
+        <location filename="../mainwindow.ui" line="6227"/>
         <source>快捷键:锁定模式</source>
         <translation>Shortcut:lock mode</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6281"/>
+        <location filename="../mainwindow.ui" line="6292"/>
         <source>开启/关闭</source>
         <translation>on/off</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6291"/>
+        <location filename="../mainwindow.ui" line="6302"/>
         <source>仅非全屏的【MPV-EASY无边框GUI】模式下有效</source>
         <oldsource>仅【MPV-EASY无边框GUI】模式下有效</oldsource>
         <translation>only valid in non-full-screen [MPV-EASY Borderless GUI] mode</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6299"/>
+        <location filename="../mainwindow.ui" line="6310"/>
         <source>锁定模式注意事项:</source>
         <translation>lock mode considerations:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6360"/>
+        <location filename="../mainwindow.ui" line="6371"/>
         <source>菜单(1)</source>
         <translation>Menu(1)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6366"/>
+        <location filename="../mainwindow.ui" line="6377"/>
         <source>显示自定义菜单A</source>
         <translation>show custom menu A</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6375"/>
+        <location filename="../mainwindow.ui" line="6386"/>
         <source>自定义菜单A的名字:</source>
         <translation>name of custom menu A:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6526"/>
+        <location filename="../mainwindow.ui" line="6537"/>
         <source>上移</source>
         <translation>move up</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6543"/>
+        <location filename="../mainwindow.ui" line="6554"/>
         <source>下移</source>
         <translation>move down</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6731"/>
+        <location filename="../mainwindow.ui" line="6742"/>
         <source>菜单项名字</source>
         <translation>menu item name</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="5999"/>
+        <location filename="../mainwindow.ui" line="6000"/>
         <source>退出全屏</source>
         <translation>exit full screen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6009"/>
+        <location filename="../mainwindow.ui" line="6010"/>
         <source>Ctrl+F</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6019"/>
+        <location filename="../mainwindow.ui" line="6020"/>
         <source>Ctrl+G</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6024"/>
+        <location filename="../mainwindow.ui" line="6025"/>
         <source>音量调整</source>
         <translation>volume change</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6029"/>
-        <location filename="../mainwindow.ui" line="6044"/>
+        <location filename="../mainwindow.ui" line="6030"/>
+        <location filename="../mainwindow.ui" line="6045"/>
         <source>滚轮</source>
         <translation>mouse wheel</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6034"/>
+        <location filename="../mainwindow.ui" line="6035"/>
         <source>非小键盘0</source>
         <translation>non-numeric keyboard: 0</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6039"/>
+        <location filename="../mainwindow.ui" line="6040"/>
         <source>加大音量</source>
         <translation>increase</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6049"/>
+        <location filename="../mainwindow.ui" line="6050"/>
         <source>非小键盘9</source>
         <oldsource>非小键盘1</oldsource>
         <translation>non-numeric keyboard: 9</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6054"/>
+        <location filename="../mainwindow.ui" line="6055"/>
         <source>减小音量</source>
         <translation>decrease</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6063"/>
+        <location filename="../mainwindow.ui" line="6074"/>
         <source>快捷键:播放列表</source>
         <translation>Shortcut:playlist</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6144"/>
+        <location filename="../mainwindow.ui" line="6155"/>
         <source>播放列表形式播放</source>
         <translation>playlist play</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6149"/>
+        <location filename="../mainwindow.ui" line="6160"/>
         <source>添加：把多个文件拖放进界面</source>
         <translation>add:drag and drop multiple files into interface</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6154"/>
+        <location filename="../mainwindow.ui" line="6165"/>
         <source>添加：(临时设置菜单中)使用【打开文件...】后多选</source>
         <translation>add:use [open file...] menu item</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6159"/>
+        <location filename="../mainwindow.ui" line="6170"/>
         <source>普通播放列表：右键点击切换箭头显示列表</source>
         <translation>display: right-click toggle arrows</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6164"/>
+        <location filename="../mainwindow.ui" line="6175"/>
         <source>高级播放列表：临时设置菜单中点击【显示高级播放列表】</source>
         <translation>display:use [show advanced playlist] menu item</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6169"/>
+        <location filename="../mainwindow.ui" line="6180"/>
         <source>高级播放列表</source>
         <translation>advanced playlist play</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6174"/>
+        <location filename="../mainwindow.ui" line="6185"/>
         <source>键盘(高级播放列表显示时)：</source>
         <translation>keyboard(advanced playlist is displayed):</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6179"/>
+        <location filename="../mainwindow.ui" line="6190"/>
         <source>上 | 下 ：选择或选中后调整顺序</source>
         <translation>up | down: select or change order after select</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6184"/>
+        <location filename="../mainwindow.ui" line="6195"/>
         <source>右：选中/取消选中</source>
         <translation>right: select current item</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6189"/>
+        <location filename="../mainwindow.ui" line="6200"/>
         <source>左：移除当前选项</source>
         <translation>left: remove current item</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6194"/>
+        <location filename="../mainwindow.ui" line="6205"/>
         <source>回车：播放当前项目</source>
         <translation>enter: play the current item</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6199"/>
+        <location filename="../mainwindow.ui" line="6210"/>
         <source>p：重新排序</source>
         <translation>p: reorder</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6204"/>
+        <location filename="../mainwindow.ui" line="6215"/>
         <source>k：保存高级播放列表</source>
         <translation>k: save advanced playlist</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6305"/>
+        <location filename="../mainwindow.ui" line="6316"/>
         <source>1.开启锁定模式后,界面上的所有控件一直会处于隐藏状态.
 2.进入全屏状态后会自动关闭锁定模式.
 3.锁定模式下,播放器窗口是否处于焦点状态需要自行手动确认和判断.</source>
@@ -936,7 +926,7 @@ minimum width: 640px.</translation>
 3. in the lock mode, whether the player window is in focus requires manual confirmation and judgment.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6850"/>
+        <location filename="../mainwindow.ui" line="6861"/>
         <source>其他(1)</source>
         <translation>Other(1)</translation>
     </message>
@@ -946,18 +936,18 @@ minimum width: 640px.</translation>
         <translation>Mode</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7122"/>
+        <location filename="../mainwindow.ui" line="7133"/>
         <source>设置默认程序*</source>
         <translation>set default program*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7288"/>
+        <location filename="../mainwindow.ui" line="7299"/>
         <source>关闭UAC步骤:</source>
         <translation>Disable UAC steps:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="312"/>
-        <location filename="../mainwindow.ui" line="7448"/>
+        <location filename="../mainwindow.ui" line="7459"/>
         <source>关于</source>
         <translation>About</translation>
     </message>
@@ -967,29 +957,29 @@ minimum width: 640px.</translation>
         <translation>Imitating gaussian blur of OSC:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6954"/>
+        <location filename="../mainwindow.ui" line="6965"/>
         <source>调整窗口大小时立刻隐藏主要控件*</source>
         <translation>hide the main widget immediately when resizing the window*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7029"/>
+        <location filename="../mainwindow.ui" line="7040"/>
         <source>已关闭UAC时可跳过这些步骤</source>
         <translation>these steps can be skipped when UAC is turned off</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7041"/>
-        <location filename="../mainwindow.ui" line="7295"/>
+        <location filename="../mainwindow.ui" line="7052"/>
+        <location filename="../mainwindow.ui" line="7306"/>
         <source>1.点击下方按钮,windows文件资源管理器会自动打开到程序所在文件夹.</source>
         <translation>1.click the button below, windows file explorer will automatically open to the folder where the program is located.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7062"/>
-        <location filename="../mainwindow.ui" line="7319"/>
+        <location filename="../mainwindow.ui" line="7073"/>
+        <location filename="../mainwindow.ui" line="7330"/>
         <source>打开程序文件夹</source>
         <translation>open program folder</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7371"/>
+        <location filename="../mainwindow.ui" line="7382"/>
         <source>注意:
 在windows 8及更高版本的操作系统中,如果在【用户账户控制设置】界面调整过滑块并点击过【确定】按钮,UAC极有可能被再次自动开启,想要再次关闭UAC请重复上方步骤.</source>
         <oldsource>注意:
@@ -998,90 +988,90 @@ minimum width: 640px.</translation>
 in windows 8 and higher operating systems, if you adjust the slider in the [User Account Control Settings] interface and click the [OK] button, UAC is most likely to be automatically turned on again,to turn off UAC again, repeat the above steps.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7401"/>
+        <location filename="../mainwindow.ui" line="7412"/>
         <source>【用户账户控制设置】界面:</source>
         <translation>[User Account Control Settings] interface:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7414"/>
+        <location filename="../mainwindow.ui" line="7425"/>
         <source>打开</source>
         <translation>open</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6484"/>
+        <location filename="../mainwindow.ui" line="6495"/>
         <source>用法*</source>
         <translation>Usage*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7460"/>
-        <location filename="../mainwindow.ui" line="7515"/>
+        <location filename="../mainwindow.ui" line="7471"/>
+        <location filename="../mainwindow.ui" line="7526"/>
         <source>官网：</source>
         <translation>home:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7593"/>
+        <location filename="../mainwindow.ui" line="7604"/>
         <source>MPV说明文档：</source>
         <translation>Manual:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7616"/>
+        <location filename="../mainwindow.ui" line="7627"/>
         <source>可用脚本：</source>
         <translation>User Scripts:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7769"/>
+        <location filename="../mainwindow.ui" line="7780"/>
         <source>!!重置!!</source>
         <translation>!!reset!!</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7872"/>
+        <location filename="../mainwindow.ui" line="7878"/>
         <source>确定</source>
         <translation>ok</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7879"/>
+        <location filename="../mainwindow.ui" line="7885"/>
         <source>取消</source>
         <translation>cancel</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7886"/>
+        <location filename="../mainwindow.ui" line="7892"/>
         <source>应用</source>
         <translation>apply</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8105"/>
-        <location filename="../mainwindow.ui" line="9262"/>
+        <location filename="../mainwindow.ui" line="8111"/>
+        <location filename="../mainwindow.ui" line="9268"/>
         <source>打开最近播放的文件</source>
         <translation>open recently played file</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8120"/>
+        <location filename="../mainwindow.ui" line="8126"/>
         <source>调整视频宽高比:</source>
         <translation>video aspect ratio:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8142"/>
+        <location filename="../mainwindow.ui" line="8148"/>
         <source>视频画面旋转与缩放:</source>
         <translation>video rotate and panscan:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8161"/>
+        <location filename="../mainwindow.ui" line="8167"/>
         <source>视频画面大小:</source>
         <translation>video size:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8178"/>
+        <location filename="../mainwindow.ui" line="8184"/>
         <source>字幕字体缩放:</source>
         <translation>subtitles size:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8190"/>
+        <location filename="../mainwindow.ui" line="8196"/>
         <source>播放模式:</source>
         <translation>loop mode:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="2739"/>
-        <location filename="../mainwindow.ui" line="8213"/>
+        <location filename="../mainwindow.ui" line="8219"/>
         <source>播放倍速:</source>
         <translation>playback speed:</translation>
     </message>
@@ -1604,51 +1594,51 @@ the OSC interface must be hidden before it is actually hidden: waiting for [dura
     <message>
         <location filename="../mainwindow.ui" line="4666"/>
         <source>box样式OSC的宽度:</source>
-        <translation type="unfinished">width of the box style OSC:</translation>
+        <translation>width of the box style OSC:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4699"/>
         <source>box样式OSC可以显示的信息的最大字符数:</source>
-        <translation type="unfinished">maximum number of characters that can be displayed in box style OSC:</translation>
+        <translation>maximum number of characters that can be displayed in box style OSC:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4727"/>
         <source>隐藏后:显示浮动标题栏(启用【视频播放界面不显示边框和标题栏】时)</source>
-        <translation type="unfinished">after hiding: show floating title bar (when [play video without window border and decorations] is enabled)</translation>
+        <translation>after hiding: show floating title bar (when [play video without window border and decorations] is enabled)</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4730"/>
         <source>floating样式OSC隐藏【可以显示的信息】区块*</source>
-        <translation type="unfinished">hide the [information that can be displayed] section when using the floating style OSC*</translation>
+        <translation>hide the [information that can be displayed] section when using the floating style OSC*</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4739"/>
         <source>floating样式OSC的宽度:</source>
-        <translation type="unfinished">width of the floating style OSC:</translation>
+        <translation>width of the floating style OSC:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4772"/>
         <source>floating样式OSC的透明度*:</source>
-        <translation type="unfinished">opacity of floating style OSC*:</translation>
+        <translation>opacity of floating style OSC*:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4802"/>
         <source>OSC的图标样式:</source>
-        <translation type="unfinished">OSC icon style:</translation>
+        <translation>OSC icon style:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4841"/>
         <source>dark:OSC的背景为黑色,图标和文字为白色(按下为灰色)。
 light:OSC的背景为白色,图标和文字为黑色(按下为灰色)。
 custom:检测到用户自定义了OSC上某些元素的颜色(当为此值时,程序会跳过对OSC上所有元素的颜色的修改)。</source>
-        <translation type="unfinished">dark: the OSC background is black, with white icons and text (turning gray when pressed).
+        <translation>dark: the OSC background is black, with white icons and text (turning gray when pressed).
 light: the OSC background is white, with black icons and text (turning gray when pressed).
 custom: indicates that the user has customized the colors of certain elements on the OSC (when set to this value, the program will skip modifying the colors of any OSC elements).</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="4846"/>
         <source>OSC的风格*:</source>
-        <translation type="unfinished">OSC&apos;s style*:</translation>
+        <translation>OSC&apos;s style*:</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="5091"/>
@@ -1790,12 +1780,27 @@ but it will also affect the OSD bar (when thicker) aesthetics.</translation>
 it is recommended that this setting is not checked so that the window can be conveniently closed.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6286"/>
+        <location filename="../mainwindow.ui" line="5915"/>
+        <source>左键单击</source>
+        <translation>left mouse button: click</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="6060"/>
+        <source>MPV的菜单</source>
+        <translation>MPV menu</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="6065"/>
+        <source>右键单击</source>
+        <translation>right mouse button: click</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="6297"/>
         <source>右键双击</source>
         <translation>right mouse button:double click</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6435"/>
+        <location filename="../mainwindow.ui" line="6446"/>
         <source>数据文件存放路径:data\mpv-easy-data\mpv-easy-menu.ini
 
 使用菜单项替代键盘发送一组快捷键给mpv.
@@ -1892,84 +1897,84 @@ in mpv native gui mode, if multiple instances are enabled
 2. it is recommended to turn off the sticky top function.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6745"/>
-        <source>mpv的菜单(a)</source>
-        <translation type="unfinished">mpv menu (a)</translation>
-    </message>
-    <message>
-        <location filename="../mainwindow.ui" line="6753"/>
-        <source>默认设置时:单击鼠标右键显示</source>
-        <translation type="unfinished">with default settings: right-click to display</translation>
-    </message>
-    <message>
         <location filename="../mainwindow.ui" line="6756"/>
-        <source>使用的mpv内置菜单*:</source>
-        <translation type="unfinished">using mpv&apos;s built-in menu*:</translation>
+        <source>mpv的菜单(a)</source>
+        <translation>mpv menu (a)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6794"/>
+        <location filename="../mainwindow.ui" line="6764"/>
+        <source>默认设置时:单击鼠标右键显示</source>
+        <translation>with default settings: right-click to display</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="6767"/>
+        <source>使用的mpv内置菜单*:</source>
+        <translation>using mpv&apos;s built-in menu*:</translation>
+    </message>
+    <message>
+        <location filename="../mainwindow.ui" line="6805"/>
         <source>否则使用系统绘制的菜单
 系统绘制的菜单：
 1.可能会对操作造成负面影响。
 2.修改菜单的设置可能对其无效。</source>
-        <translation type="unfinished">otherwise, the system-rendered menu will be used.
+        <translation>otherwise, the system-rendered menu will be used.
 system-rendered menu:
 1. may have a negative impact on operation.
 2. modifications to menu settings may not take effect.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6800"/>
+        <location filename="../mainwindow.ui" line="6811"/>
         <source>使用mpv绘制的菜单*</source>
-        <translation type="unfinished">menus rendered using mpv*</translation>
+        <translation>menus rendered using mpv*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6858"/>
+        <location filename="../mainwindow.ui" line="6869"/>
         <source>调节范围:0到100.(0:顶部,100:底部)</source>
         <translation>Adjustment range: 0 to 100. (0: top, 100: bottom)</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6861"/>
+        <location filename="../mainwindow.ui" line="6872"/>
         <source>字幕纵向位置*:</source>
         <translation>subtitle vertical position*:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6885"/>
+        <location filename="../mainwindow.ui" line="6896"/>
         <source>字幕字体默认缩放倍数:</source>
         <translation>factor for text subtitle font size:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6918"/>
+        <location filename="../mainwindow.ui" line="6929"/>
         <source>首选音频语言:</source>
         <translation>preferred audio language:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6939"/>
+        <location filename="../mainwindow.ui" line="6950"/>
         <source>首选字幕语言:</source>
         <translation>preferred subtitles language:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="6951"/>
+        <location filename="../mainwindow.ui" line="6962"/>
         <source>当输出驱动为direct3d时,勾选此项可以避免在手动调整窗口尺寸时看到控件闪烁.</source>
         <translation>when the output driver is direct3d, check this option to avoid seeing the widget flicker when manually resizing the window.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7022"/>
+        <location filename="../mainwindow.ui" line="7033"/>
         <source>文件关联步骤:</source>
         <translation>file association steps:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7071"/>
-        <location filename="../mainwindow.ui" line="7328"/>
+        <location filename="../mainwindow.ui" line="7082"/>
+        <location filename="../mainwindow.ui" line="7339"/>
         <source>2.关闭所有和MPV-EASY Player有关的程序和进程(包括此程序),找到并运行程序所在文件夹下的MpvEasyAdmin.exe,MPV-EASY设置界面会再次打开.</source>
         <translation>2.close all programs and processes related to MPV-EASY Player (including this program), find and run MpvEasyAdmin.exe in the folder where the program is located, and MPV-EASY Settings interface will open again.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7090"/>
+        <location filename="../mainwindow.ui" line="7101"/>
         <source>3.点击下方【设置默认程序】按钮,控制面板会自动打开,首次打开请耐心等待其加载完毕.</source>
         <translation>3.click on [set default program] button below and control panel will open automatically.please wait for the first time to load.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7117"/>
+        <location filename="../mainwindow.ui" line="7128"/>
         <source>请勿更改【MPV-EASY Player.exe】的名字，否则关联会失败.
 软件更换路径后请重新关联.
 使用【确定】【应用】按钮不会触发文件关联.</source>
@@ -1978,22 +1983,22 @@ please re-associate the software after replacing the path.
 using the [ok] [apply] button will not trigger the file association.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7131"/>
+        <location filename="../mainwindow.ui" line="7142"/>
         <source>4.在加载完毕的控制面板中,点击左侧栏中的【MPV-EASY Player】.</source>
         <translation>4.in the loaded control panel, click &quot;mpv-easy player&quot; in the left column.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7141"/>
+        <location filename="../mainwindow.ui" line="7152"/>
         <source>5.点击右边界面下方的【选择此程序的默认值】.</source>
         <translation>5.click on the &quot;choose defaults for this program&quot; at the bottom of the right interface.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7151"/>
+        <location filename="../mainwindow.ui" line="7162"/>
         <source>6.在出现的界面中勾选需要关联的文件格式,点击保存即可.</source>
         <translation>6.check the file format that needs to be associated in the interface that appears and click save.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7237"/>
+        <location filename="../mainwindow.ui" line="7248"/>
         <source>当程序为了让所有功能都能正常工作(比如文件关联),选择使用管理员权限运行.
 这种情况下,系统默认开启的UAC会导致每次运行时都会跳出警告窗口,
 也会造成无法使用拖放的方式打开文件的问题.</source>
@@ -2002,254 +2007,254 @@ in this case, the UAC that is enabled by default on the windows system will caus
 which will also can&apos;t open files using drag and drop.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7267"/>
+        <location filename="../mainwindow.ui" line="7278"/>
         <source>为什么要关闭UAC*</source>
         <translation>why disable UAC*</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7338"/>
+        <location filename="../mainwindow.ui" line="7349"/>
         <source>3.点击下方【关闭UAC】按钮后,重启系统即可.</source>
         <translation>3.click the [Disable UAC] button below,restart the system.</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="7800"/>
+        <location filename="../mainwindow.ui" line="7811"/>
         <source>注意:有些功能的语言切换在重新运行后才会生效</source>
         <translation>note: language switching of some functions does not take effect until the program is re-run</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8307"/>
-        <location filename="../mainwindow.ui" line="8310"/>
+        <location filename="../mainwindow.ui" line="8313"/>
+        <location filename="../mainwindow.ui" line="8316"/>
         <source>音量100%</source>
         <translation>volume 100%</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8319"/>
-        <location filename="../mainwindow.ui" line="8322"/>
+        <location filename="../mainwindow.ui" line="8325"/>
+        <location filename="../mainwindow.ui" line="8328"/>
         <source>打开文件...</source>
         <translation>open file...</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8331"/>
-        <location filename="../mainwindow.ui" line="8334"/>
+        <location filename="../mainwindow.ui" line="8337"/>
+        <location filename="../mainwindow.ui" line="8340"/>
         <source>显示高级播放列表</source>
         <translation>show advanced playlist</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8343"/>
+        <location filename="../mainwindow.ui" line="8349"/>
         <source>[切换] 画面置顶</source>
         <translation>[cycle] stay on top</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8352"/>
-        <location filename="../mainwindow.ui" line="8355"/>
+        <location filename="../mainwindow.ui" line="8358"/>
+        <location filename="../mainwindow.ui" line="8361"/>
         <source>[切换] 音轨</source>
         <translation>[cycle] audio track</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8364"/>
-        <location filename="../mainwindow.ui" line="8367"/>
+        <location filename="../mainwindow.ui" line="8370"/>
+        <location filename="../mainwindow.ui" line="8373"/>
         <source>[切换] 字幕</source>
         <translation>[cycle] subtitle track</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8376"/>
-        <location filename="../mainwindow.ui" line="8379"/>
+        <location filename="../mainwindow.ui" line="8382"/>
+        <location filename="../mainwindow.ui" line="8385"/>
         <source>[切换] 显示文件信息</source>
         <translation>[cycle] file information</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8388"/>
+        <location filename="../mainwindow.ui" line="8394"/>
         <source>退出</source>
         <translation>quit</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8452"/>
-        <location filename="../mainwindow.ui" line="8455"/>
+        <location filename="../mainwindow.ui" line="8458"/>
+        <location filename="../mainwindow.ui" line="8461"/>
         <source>刷新</source>
         <translation>[refresh]</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8460"/>
+        <location filename="../mainwindow.ui" line="8466"/>
         <source>默认宽高比</source>
         <translation>default</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8589"/>
+        <location filename="../mainwindow.ui" line="8595"/>
         <source>视频画面旋转:</source>
         <translation>video rotate:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8594"/>
+        <location filename="../mainwindow.ui" line="8600"/>
         <source>不旋转</source>
         <translation>rotate by 0 degrees</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8603"/>
+        <location filename="../mainwindow.ui" line="8609"/>
         <source>90度</source>
         <translation>rotate by 90 degrees</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8612"/>
+        <location filename="../mainwindow.ui" line="8618"/>
         <source>180度</source>
         <translation>rotate by 180 degrees</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8621"/>
+        <location filename="../mainwindow.ui" line="8627"/>
         <source>270度</source>
         <translation>rotate by 270 degrees</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8629"/>
+        <location filename="../mainwindow.ui" line="8635"/>
         <source>视频画面缩放:</source>
         <translation>video panscan:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8637"/>
+        <location filename="../mainwindow.ui" line="8643"/>
         <source>画面不与窗口一同缩放【no】时生效</source>
         <translation>disable scaling of the video = &quot;no&quot;</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8646"/>
+        <location filename="../mainwindow.ui" line="8652"/>
         <source>画面适合显示器宽度(上下黑边)</source>
         <translation>display with black bands</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8655"/>
+        <location filename="../mainwindow.ui" line="8661"/>
         <source>画面适合显示器高度(左右裁切)</source>
         <translation>display without black bands</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8663"/>
+        <location filename="../mainwindow.ui" line="8669"/>
         <source>尺寸以屏幕大小为限</source>
         <translation>limited to the size of screen</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8749"/>
+        <location filename="../mainwindow.ui" line="8755"/>
         <source>字体+</source>
         <translation>size +</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8758"/>
+        <location filename="../mainwindow.ui" line="8764"/>
         <source>不缩放</source>
         <translation>reset</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8767"/>
+        <location filename="../mainwindow.ui" line="8773"/>
         <source>字体-</source>
         <translation>size -</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8775"/>
+        <location filename="../mainwindow.ui" line="8781"/>
         <source>针对当前文件:</source>
         <translation>for file:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8784"/>
+        <location filename="../mainwindow.ui" line="8790"/>
         <source>重复播放:启用</source>
         <translation>loop file: enabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8789"/>
+        <location filename="../mainwindow.ui" line="8795"/>
         <source>重复播放:禁用</source>
         <translation>loop file: disabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8797"/>
+        <location filename="../mainwindow.ui" line="8803"/>
         <source>针对播放列表:</source>
         <translation>for playlist:</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8806"/>
+        <location filename="../mainwindow.ui" line="8812"/>
         <source>循环播放:启用</source>
         <translation>loop playlist: enabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8811"/>
+        <location filename="../mainwindow.ui" line="8817"/>
         <source>循环播放:禁用</source>
         <translation>loop playlist: disabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8816"/>
+        <location filename="../mainwindow.ui" line="8822"/>
         <source>循环播放2回</source>
         <translation>loop playlist: 2 times</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8821"/>
+        <location filename="../mainwindow.ui" line="8827"/>
         <source>循环播放4回</source>
         <translation>loop playlist: 4 times</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8826"/>
+        <location filename="../mainwindow.ui" line="8832"/>
         <source>循环播放6回</source>
         <translation>loop playlist: 6 times</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8831"/>
+        <location filename="../mainwindow.ui" line="8837"/>
         <source>循环播放8回</source>
         <translation>loop playlist: 8 times</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8836"/>
+        <location filename="../mainwindow.ui" line="8842"/>
         <source>循环播放10回</source>
         <translation>loop playlist: 10 times</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8845"/>
+        <location filename="../mainwindow.ui" line="8851"/>
         <source>循环随机播放:启用</source>
         <translation>loop playlist and shuffle: enabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8850"/>
+        <location filename="../mainwindow.ui" line="8856"/>
         <source>循环随机播放:禁用</source>
         <translation>loop playlist and shuffle: disabled</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8855"/>
+        <location filename="../mainwindow.ui" line="8861"/>
         <source>0.2(1/5倍)</source>
         <translation>speed 0.2x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8860"/>
+        <location filename="../mainwindow.ui" line="8866"/>
         <source>0.25(1/4倍)</source>
         <translation>speed 0.25x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8865"/>
+        <location filename="../mainwindow.ui" line="8871"/>
         <source>0.33(1/3倍)</source>
         <translation>speed 0.33x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8870"/>
+        <location filename="../mainwindow.ui" line="8876"/>
         <source>0.5(1/2倍)</source>
         <translation>speed 0.5x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8875"/>
+        <location filename="../mainwindow.ui" line="8881"/>
         <source>1(正常播放速度)</source>
         <translation>normal speed</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8880"/>
+        <location filename="../mainwindow.ui" line="8886"/>
         <source>1.5倍</source>
         <translation>speed 1.5x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8885"/>
+        <location filename="../mainwindow.ui" line="8891"/>
         <source>2倍</source>
         <translation>speed 2x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8890"/>
+        <location filename="../mainwindow.ui" line="8896"/>
         <source>2.5倍</source>
         <translation>speed 2.5x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8895"/>
+        <location filename="../mainwindow.ui" line="8901"/>
         <source>3倍</source>
         <translation>speed 3x</translation>
     </message>
     <message>
-        <location filename="../mainwindow.ui" line="8900"/>
+        <location filename="../mainwindow.ui" line="8906"/>
         <source>4倍</source>
         <translation>speed 4x</translation>
     </message>
