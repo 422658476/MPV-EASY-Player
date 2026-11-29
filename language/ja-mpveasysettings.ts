@@ -1768,17 +1768,17 @@ msg-bar: 進捗バーとテキストの両方を表示</translation>
     <message>
         <location filename="../mainwindow.ui" line="5915"/>
         <source>左键单击</source>
-        <translation type="unfinished"></translation>
+        <translation>左クリック</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6060"/>
         <source>MPV的菜单</source>
-        <translation type="unfinished"></translation>
+        <translation>MPV のメニュー</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6065"/>
         <source>右键单击</source>
-        <translation type="unfinished"></translation>
+        <translation>右クリック</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6297"/>
