@@ -1790,17 +1790,17 @@ ti consigliamo di non selezionare questa impostazione in modo che la finestra po
     <message>
         <location filename="../mainwindow.ui" line="5915"/>
         <source>左键单击</source>
-        <translation type="unfinished"></translation>
+        <translation>pulsante sinistro mouse: clic</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6060"/>
         <source>MPV的菜单</source>
-        <translation type="unfinished"></translation>
+        <translation>menu MPV</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6065"/>
         <source>右键单击</source>
-        <translation type="unfinished"></translation>
+        <translation>pulsante destro mouse: clic</translation>
     </message>
     <message>
         <location filename="../mainwindow.ui" line="6297"/>
